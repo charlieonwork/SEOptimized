@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "consultant-image",
+      "description": "A professional portrait of the lead SEO consultant.",
+      "imageUrl": "https://picsum.photos/seed/seo-consultant/500/500",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "case-study-1",
+      "description": "Image representing business growth for the first case study.",
+      "imageUrl": "https://picsum.photos/seed/case1/600/400",
+      "imageHint": "business growth"
+    },
+    {
+      "id": "case-study-2",
+      "description": "Image with a data chart for the second case study.",
+      "imageUrl": "https://picsum.photos/seed/case2/600/400",
+      "imageHint": "data chart"
+    },
+    {
+      "id": "case-study-3",
+      "description": "Image showing website analytics for the third case study.",
+      "imageUrl": "https://picsum.photos/seed/case3/600/400",
+      "imageHint": "website analytics"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar for the first client testimonial.",
+      "imageUrl": "https://picsum.photos/seed/avatar1/100/100",
+      "imageHint": "happy client"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar for the second client testimonial.",
+      "imageUrl": "https://picsum.photos/seed/avatar2/100/100",
+      "imageHint": "satisfied customer"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar for the third client testimonial.",
+      "imageUrl": "https://picsum.photos/seed/avatar3/100/100",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "blog-1",
+      "description": "Image for a blog post about SEO strategy.",
+      "imageUrl": "https://picsum.photos/seed/blog1/600/400",
+      "imageHint": "seo strategy"
+    },
+    {
+      "id": "blog-2",
+      "description": "Image for a blog post about content marketing.",
+      "imageUrl": "https://picsum.photos/seed/blog2/600/400",
+      "imageHint": "content marketing"
+    },
+    {
+      "id": "blog-3",
+      "description": "Image for a blog post about digital search.",
+      "imageUrl": "https://picsum.photos/seed/blog3/600/400",
+      "imageHint": "digital search"
+    }
+  ]
 }
